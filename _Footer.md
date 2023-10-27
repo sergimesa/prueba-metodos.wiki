@@ -1,4 +1,4 @@
 # trabajo de metodos
-## Daniel 
+## Daniel rivas
 ## Santiago
 ## Sergio
